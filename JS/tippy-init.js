@@ -1,6 +1,6 @@
 import tippy from 'tippy.js';
 
-tippy('.tooltip-1', {
+tippy('.projects__text-tooltip--trends', {
     content: 'Пример современных тенденций - современная методология разработки',
     theme: 'projects',
     maxWidth: 264,
@@ -8,7 +8,7 @@ tippy('.tooltip-1', {
     trigger: 'click focus',
 });
 
-tippy('.tooltip-2', {
+tippy('.projects__text-tooltip--analytics', {
     content: 'Приятно, граждане, наблюдать, как сделанные на базе аналитики выводы вызывают у вас эмоции',
     theme: 'projects',
     maxWidth: 264,
@@ -16,7 +16,7 @@ tippy('.tooltip-2', {
     trigger: 'click focus',
 });
 
-tippy('.tooltip-3', {
+tippy('.projects__text-tooltip--quality', {
     content: 'В стремлении повысить качество',
     theme: 'projects',
     maxWidth: 264,

@@ -2324,8 +2324,7 @@ input::-webkit-inner-spin-button {
     opacity: 1;
 }
 
-.swiper5__buttons-prev,
-.swiper5__buttons-next {
+.projects__slider-button {
     position: absolute;
     display: flex;
     align-items: center;
@@ -2342,33 +2341,27 @@ input::-webkit-inner-spin-button {
     cursor: pointer;
 }
 
-.swiper5__buttons-prev svg,
-.swiper5__buttons-next svg {
+.projects__slider-button svg {
     display: block;
 }
 
-.swiper5__buttons-prev svg use,
-.swiper5__buttons-next svg use {
+.projects__slider-button svg use {
     transition: none;
 }
 
-.swiper5__buttons-prev:hover svg use,
-.swiper5__buttons-next:hover svg use {
+.projects__slider-button:hover svg use {
     fill: #9d5cd0;
 }
 
-.swiper5__buttons-prev:focus-visible,
-.swiper5__buttons-next:focus-visible {
+.projects__slider-button:focus-visible {
     border-color: black;
 }
 
-.swiper5__buttons-prev:active svg use,
-.swiper5__buttons-next:active svg use {
+.projects__slider-button:active svg use {
     fill: #7943a4;
 }
 
-.swiper5__buttons-prev:focus-visible svg use,
-.swiper5__buttons-next:focus-visible svg use {
+.projects__slider-button:focus-visible svg use {
     fill: #666666;
 }
 
@@ -2381,12 +2374,12 @@ input::-webkit-inner-spin-button {
     fill: #666666;
 }
  
-.swiper5__buttons-next {
+.projects__slider-button--next {
     right: -1px;
     bottom: 58px;
 }
 
-.swiper5__buttons-prev {
+.projects__slider-button--prev {
     left: -3px;
     top: 113px;
 }
@@ -3277,11 +3270,11 @@ input::-webkit-inner-spin-button {
         height: 128px;
     }
 
-    .swiper5__buttons-prev {
+    .projects__slider-button--prev {
         top: 102px;
     }
 
-    .swiper5__buttons-next {
+    .projects__slider-button--next {
         bottom: 47px;
     }
 
@@ -3682,11 +3675,11 @@ input::-webkit-inner-spin-button {
         height: 106px;
     }
 
-    .swiper5__buttons-prev {
+    .projects__slider-button--prev {
         top: 98px;    
     }
 
-    .swiper5__buttons-next {
+    .projects__slider-button--next {
         bottom: 35px;
     }
 
@@ -4771,11 +4764,11 @@ input::-webkit-inner-spin-button {
         width: 54%;
     }
 
-    .swiper5__buttons-prev {
+    .projects__slider-button--prev {
         top: 57px;
     }
 
-    .swiper5__buttons-next {
+    .projects__slider-button--next {
         bottom: 16px;
     }
 

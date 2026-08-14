@@ -241,8 +241,8 @@ const swiper4 = new Swiper('.swiper5', {
     slidesPerView: 1,
     slidesPerGroup: 1,
     navigation: {
-        nextEl: '.swiper5__buttons-next',
-        prevEl: '.swiper5__buttons-prev',
+        nextEl: '.projects__slider-button--next',
+        prevEl: '.projects__slider-button--prev',
     },
     
     breakpoints: {
