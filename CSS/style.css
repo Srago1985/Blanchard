@@ -2704,21 +2704,21 @@ input::-webkit-inner-spin-button {
     margin: 0;
 }
 
-.footer__socials {
+.footer__social-links {
     display: flex;
     gap: 20px;
 }
 
-.footer__socials-item:focus-visible svg use,
-.footer__socials-item:hover svg use {
+.footer__social-link:focus-visible svg use,
+.footer__social-link:hover svg use {
     fill: white;
 }
 
-.footer__socials-item:active svg use {
+.footer__social-link:active svg use {
     fill: #9d5cd0;
 }
 
-.footer__socials-item svg use {
+.footer__social-link svg use {
     transition: .3s ease-in-out;
 }
 
@@ -3289,12 +3289,12 @@ input::-webkit-inner-spin-button {
         padding-top: 40px;
     }
 
-    .footer__socials-item svg {
+    .footer__social-link svg {
         width: 60px;
         height: 60px;
     }
 
-    .footer__socials {
+    .footer__social-links {
         gap: 30px;
     }
 
@@ -4168,11 +4168,11 @@ input::-webkit-inner-spin-button {
         justify-content: center;
     }
 
-    .footer__socials {
+    .footer__social-links {
         margin-bottom: 15px;
     }
 
-    .footer__socials-item svg {
+    .footer__social-link svg {
         width: 50px;
         height: 50px;
     }
