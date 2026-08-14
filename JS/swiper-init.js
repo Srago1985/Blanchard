@@ -20,12 +20,12 @@ const swiper1 = new Swiper('.swiper1', {
         rows: 1,
     },
     pagination: {
-        el: '.swiper1__pagination',
+        el: '.gallery__slider-pagination',
         type: 'fraction',
     },
     navigation: {
-        nextEl: '.swiper1__buttons-next',
-        prevEl: '.swiper1__buttons-prev',
+        nextEl: '.gallery__slider-button--next',
+        prevEl: '.gallery__slider-button--prev',
     },
     breakpoints: {
         453: {
@@ -241,8 +241,8 @@ const swiper4 = new Swiper('.swiper5', {
     slidesPerView: 1,
     slidesPerGroup: 1,
     navigation: {
-        nextEl: '.swiper5__buttons-next',
-        prevEl: '.swiper5__buttons-prev',
+        nextEl: '.projects__slider-button--next',
+        prevEl: '.projects__slider-button--prev',
     },
     
     breakpoints: {

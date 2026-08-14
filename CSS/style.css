@@ -618,21 +618,21 @@ ul {
     animation: pulse 10s ease-in-out infinite;         
 }
 
-.slide1 {
+.hero__slide--alkazar {
     overflow: hidden;
     background-image: url(../IMG/alkazar.jpg);
     width: 100%;
     background-repeat: no-repeat;    
 }
 
-.slide2 {
+.hero__slide--lemoine {
     overflow: hidden;
     background-image: url(../IMG/lemoine.jpg);    
     width: 100%;
     background-repeat: no-repeat;    
 }
 
-.slide3 {
+.hero__slide--mason {
     overflow: hidden;
     background-image: url(../IMG/mason.jpg);    
     width: 100%;
@@ -962,15 +962,14 @@ ul {
     opacity: 1;
 }
 
-.swiper1__buttons {
+.gallery__slider-controls {
     display: flex;
     justify-content: flex-start;
     align-items: center;
     margin-bottom: 27px;    
 }
 
-.swiper1__buttons-prev,
-.swiper1__buttons-next {
+.gallery__slider-button {
     margin: 0;
     padding: 0;
     border: 2px solid transparent;
@@ -982,40 +981,39 @@ ul {
     transition: none;
 }
 
-.swiper1__buttons-prev svg use,
-.swiper1__buttons-next svg use{
+.gallery__slider-button svg use{
     transition: none;
 }
 
-.swiper1__buttons-prev:hover svg use {
+.gallery__slider-button--prev:hover svg use {
     fill: #9d5cd0;
 }
 
-.swiper1__buttons-next:hover svg use {
+.gallery__slider-button--next:hover svg use {
     fill: #9d5cd0;
 }
 
-.swiper1__buttons-prev:focus-visible {
+.gallery__slider-button--prev:focus-visible {
     border-color: black;    
 }
 
-.swiper1__buttons-next:focus-visible {
+.gallery__slider-button--next:focus-visible {
     border-color: black;
 }
 
-.swiper1__buttons-prev:active svg use {
+.gallery__slider-button--prev:active svg use {
     fill: #7943a4;
 }
 
-.swiper1__buttons-prev:focus-visible svg use {
+.gallery__slider-button--prev:focus-visible svg use {
     fill: #666666;
 }
 
-.swiper1__buttons-next:active svg use {
+.gallery__slider-button--next:active svg use {
     fill: #7943a4;
 }
 
-.swiper1__buttons-next:focus-visible svg use {
+.gallery__slider-button--next:focus-visible svg use {
     fill: #666666;
 }
 
@@ -1023,20 +1021,20 @@ ul {
     fill: #666666;    
 }
 
-.swiper1__buttons .swiper-button-disabled {
+.gallery__slider-controls .swiper-button-disabled {
     opacity: 0.5;
     pointer-events: none;
 }
 
-.swiper1__buttons .swiper-button-disabled svg use {
+.gallery__slider-controls .swiper-button-disabled svg use {
     fill: #666666;
 }
 
-.swiper1__buttons-prev {
+.gallery__slider-button--prev {
     margin-right: 11px;
 }
 
-.swiper1__pagination {
+.gallery__slider-pagination {
     max-width: 51px;
     text-align: center;
     margin-right: 8px;
@@ -1069,19 +1067,19 @@ ul {
     margin-right: 50px;
 }
 
-.tabs-panel {
+.catalog__panel {
     display: none;
 }
 
-.tabs-panel-active {
+.catalog__panel--active {
     display: flex;
 }
 
-.portrait-panel {
+.catalog__portrait {
     display: none;
 }
 
-.portrait-panel-active {
+.catalog__portrait--active {
     display: block;
 }
 
@@ -1294,18 +1292,18 @@ ul {
     outline: none;
 }
 
-.btn-active {
+.catalog__country--active {
     position: relative;
 }
 
-.portrait-panel[data-target="fish4"],
-.portrait-panel[data-target="fish1"],
-.portrait-panel[data-target="fish2"],
-.portrait-panel[data-target="fish5"] {
+.catalog__portrait[data-target="fish4"],
+.catalog__portrait[data-target="fish1"],
+.catalog__portrait[data-target="fish2"],
+.catalog__portrait[data-target="fish5"] {
     display: block;
 }
 
-.btn-active::after {
+.catalog__country--active::after {
     position: absolute;
     content: '';
     top: -8px;
@@ -1481,7 +1479,7 @@ ul {
     column-count: 3;   
 }
 
-.catalog__right-country.accordion.ui-accordion.ui-widget.ui-helper-reset {
+.catalog__right-country.catalog__accordion.ui-accordion.ui-widget.ui-helper-reset {
     width: 100%;
 }
 
@@ -1578,7 +1576,7 @@ ul {
 	height: 100%;
 }
 
-.modal-close {
+.modal__close {
     background-image: url(../IMG/close-cross.svg);
     border: none;
     background-color: transparent;
@@ -1601,17 +1599,17 @@ ul {
 	text-align: left;
 }
 
-.modal-content {
+.modal__content {
     display: flex;
 }
 
-.modal-text {
+.modal__text {
     margin: auto 49px;
     display: flex;
     flex-direction: column;
 }
 
-.modal-title {
+.modal__title {
     margin: 0;
     font-weight: 600;
     font-size: 24px;
@@ -1619,21 +1617,21 @@ ul {
     color: #333333;
 }
 
-.modal-name {
+.modal__name {
     font-weight: 600;
     font-size: 16px;
     line-height: 1.375;
     color: #333333;
 }
 
-.modal-date {
+.modal__date {
     font-size: 12px;
     line-height: 1.333;
     color: #969696;
     margin-bottom: 10%;
 }
 
-.modal-description {
+.modal__description {
     font-size: 16px;
     line-height: 1.375;
     color: #333333;
@@ -2324,8 +2322,7 @@ input::-webkit-inner-spin-button {
     opacity: 1;
 }
 
-.swiper5__buttons-prev,
-.swiper5__buttons-next {
+.projects__slider-button {
     position: absolute;
     display: flex;
     align-items: center;
@@ -2342,33 +2339,27 @@ input::-webkit-inner-spin-button {
     cursor: pointer;
 }
 
-.swiper5__buttons-prev svg,
-.swiper5__buttons-next svg {
+.projects__slider-button svg {
     display: block;
 }
 
-.swiper5__buttons-prev svg use,
-.swiper5__buttons-next svg use {
+.projects__slider-button svg use {
     transition: none;
 }
 
-.swiper5__buttons-prev:hover svg use,
-.swiper5__buttons-next:hover svg use {
+.projects__slider-button:hover svg use {
     fill: #9d5cd0;
 }
 
-.swiper5__buttons-prev:focus-visible,
-.swiper5__buttons-next:focus-visible {
+.projects__slider-button:focus-visible {
     border-color: black;
 }
 
-.swiper5__buttons-prev:active svg use,
-.swiper5__buttons-next:active svg use {
+.projects__slider-button:active svg use {
     fill: #7943a4;
 }
 
-.swiper5__buttons-prev:focus-visible svg use,
-.swiper5__buttons-next:focus-visible svg use {
+.projects__slider-button:focus-visible svg use {
     fill: #666666;
 }
 
@@ -2381,12 +2372,12 @@ input::-webkit-inner-spin-button {
     fill: #666666;
 }
  
-.swiper5__buttons-next {
+.projects__slider-button--next {
     right: -1px;
     bottom: 58px;
 }
 
-.swiper5__buttons-prev {
+.projects__slider-button--prev {
     left: -3px;
     top: 113px;
 }
@@ -2704,21 +2695,21 @@ input::-webkit-inner-spin-button {
     margin: 0;
 }
 
-.footer__socials {
+.footer__social-links {
     display: flex;
     gap: 20px;
 }
 
-.footer__socials-item:focus-visible svg use,
-.footer__socials-item:hover svg use {
+.footer__social-link:focus-visible svg use,
+.footer__social-link:hover svg use {
     fill: white;
 }
 
-.footer__socials-item:active svg use {
+.footer__social-link:active svg use {
     fill: #9d5cd0;
 }
 
-.footer__socials-item svg use {
+.footer__social-link svg use {
     transition: .3s ease-in-out;
 }
 
@@ -3147,17 +3138,17 @@ input::-webkit-inner-spin-button {
         top: 0;
     }
 
-    .slide1 {
+    .hero__slide--alkazar {
         background-image: url(../IMG/alkazar1024.jpg);
         background-size: cover;
     }
 
-    .slide2 {
+    .hero__slide--lemoine {
         background-image: url(../IMG/lemoine1024.png);
         background-size: cover;
     }
 
-    .slide3 {
+    .hero__slide--mason {
         background-image: url(../IMG/mason1024.png);
         background-size: cover;
     }
@@ -3166,7 +3157,7 @@ input::-webkit-inner-spin-button {
         margin-bottom: 366px;
     }
 
-    .swiper1__buttons-prev {
+    .gallery__slider-button--prev {
         margin-right: 8px;
     }
 
@@ -3184,11 +3175,11 @@ input::-webkit-inner-spin-button {
         height: 280px;        
     }
 
-    .modal-text {
+    .modal__text {
         margin: auto 10px;
     }
 
-    .modal-picture {
+    .modal__picture {
         width: 250px;
         height: 250px;
     }
@@ -3197,7 +3188,7 @@ input::-webkit-inner-spin-button {
         padding-top: 106px;
     }
 
-    .swiper1__buttons {
+    .gallery__slider-controls {
         margin-bottom: 26px;
     }
 
@@ -3277,11 +3268,11 @@ input::-webkit-inner-spin-button {
         height: 128px;
     }
 
-    .swiper5__buttons-prev {
+    .projects__slider-button--prev {
         top: 102px;
     }
 
-    .swiper5__buttons-next {
+    .projects__slider-button--next {
         bottom: 47px;
     }
 
@@ -3289,12 +3280,12 @@ input::-webkit-inner-spin-button {
         padding-top: 40px;
     }
 
-    .footer__socials-item svg {
+    .footer__social-link svg {
         width: 60px;
         height: 60px;
     }
 
-    .footer__socials {
+    .footer__social-links {
         gap: 30px;
     }
 
@@ -3455,15 +3446,15 @@ input::-webkit-inner-spin-button {
         padding-bottom: 68px;
     }
 
-    .slide1 {
+    .hero__slide--alkazar {
         background-image: url(../IMG/alkazar768.jpg);
     }
 
-    .slide2 {
+    .hero__slide--lemoine {
         background-image: url(../IMG/lemoine768.jpg);
     }
 
-    .slide3 {
+    .hero__slide--mason {
         background-image: url(../IMG/mason768.jpg);
     }
 
@@ -3498,24 +3489,24 @@ input::-webkit-inner-spin-button {
         margin-bottom: 30px;
     }
 
-    .swiper1__buttons {
+    .gallery__slider-controls {
         margin-bottom: 29px;
     }
 
-    .swiper1__buttons-prev {
+    .gallery__slider-button--prev {
         margin-right: 7px;
     }
 
-    .modal-content {
+    .modal__content {
         flex-direction: column;        
     }
 
-    .modal-picture {
+    .modal__picture {
         height: 100%;
         width: 100%;
     }
 
-    .modal-description {
+    .modal__description {
         margin-bottom: 5%;
     }
 
@@ -3539,7 +3530,7 @@ input::-webkit-inner-spin-button {
         margin: 0;        
     }
 
-    .tabs-panel-active {
+    .catalog__panel--active {
         flex-direction: column-reverse;
     }
 
@@ -3682,11 +3673,11 @@ input::-webkit-inner-spin-button {
         height: 106px;
     }
 
-    .swiper5__buttons-prev {
+    .projects__slider-button--prev {
         top: 98px;    
     }
 
-    .swiper5__buttons-next {
+    .projects__slider-button--next {
         bottom: 35px;
     }
 
@@ -4168,11 +4159,11 @@ input::-webkit-inner-spin-button {
         justify-content: center;
     }
 
-    .footer__socials {
+    .footer__social-links {
         margin-bottom: 15px;
     }
 
-    .footer__socials-item svg {
+    .footer__social-link svg {
         width: 50px;
         height: 50px;
     }
@@ -4466,11 +4457,11 @@ input::-webkit-inner-spin-button {
         line-height: 1.333;
     }
 
-    .slide2 {
+    .hero__slide--lemoine {
         background-image: url(../IMG/lemoine320.jpg);
     }
 
-    .slide3 {
+    .hero__slide--mason {
         background-image: url(../IMG/mason320.jpg);
     }
 
@@ -4544,7 +4535,7 @@ input::-webkit-inner-spin-button {
         height: 367px;
     }
 
-    .swiper1__buttons {
+    .gallery__slider-controls {
         order: 2;
         margin: 0;
         justify-content: center;
@@ -4771,11 +4762,11 @@ input::-webkit-inner-spin-button {
         width: 54%;
     }
 
-    .swiper5__buttons-prev {
+    .projects__slider-button--prev {
         top: 57px;
     }
 
-    .swiper5__buttons-next {
+    .projects__slider-button--next {
         bottom: 16px;
     }
 

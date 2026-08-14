@@ -2,7 +2,7 @@ import $ from 'jquery';
 
 const initCatalogAccordion = () => {
     const mobileBreakpoint = 640;
-    const accordion = $('.accordion');
+    const accordion = $('.catalog__accordion');
 
     if (!accordion.length || typeof accordion.accordion !== 'function') {
         return;
