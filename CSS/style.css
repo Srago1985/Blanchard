@@ -1599,17 +1599,17 @@ ul {
 	text-align: left;
 }
 
-.modal-content {
+.modal__content {
     display: flex;
 }
 
-.modal-text {
+.modal__text {
     margin: auto 49px;
     display: flex;
     flex-direction: column;
 }
 
-.modal-title {
+.modal__title {
     margin: 0;
     font-weight: 600;
     font-size: 24px;
@@ -1617,21 +1617,21 @@ ul {
     color: #333333;
 }
 
-.modal-name {
+.modal__name {
     font-weight: 600;
     font-size: 16px;
     line-height: 1.375;
     color: #333333;
 }
 
-.modal-date {
+.modal__date {
     font-size: 12px;
     line-height: 1.333;
     color: #969696;
     margin-bottom: 10%;
 }
 
-.modal-description {
+.modal__description {
     font-size: 16px;
     line-height: 1.375;
     color: #333333;
@@ -3175,11 +3175,11 @@ input::-webkit-inner-spin-button {
         height: 280px;        
     }
 
-    .modal-text {
+    .modal__text {
         margin: auto 10px;
     }
 
-    .modal-picture {
+    .modal__picture {
         width: 250px;
         height: 250px;
     }
@@ -3497,16 +3497,16 @@ input::-webkit-inner-spin-button {
         margin-right: 7px;
     }
 
-    .modal-content {
+    .modal__content {
         flex-direction: column;        
     }
 
-    .modal-picture {
+    .modal__picture {
         height: 100%;
         width: 100%;
     }
 
-    .modal-description {
+    .modal__description {
         margin-bottom: 5%;
     }
 
