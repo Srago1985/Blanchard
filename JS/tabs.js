@@ -9,14 +9,14 @@ const initCatalogTabs = () => {
             }
 
             document.querySelectorAll('.tabs-panel').forEach((tabsContent) => {
-                tabsContent.classList.remove('tabs-panel-active');
+                tabsContent.classList.remove('tabs-panel--active');
             });
 
             document.querySelectorAll('.catalog__country').forEach((el) => {
                 el.classList.remove('btn-active');
             });
 
-            target.classList.add('tabs-panel-active');
+            target.classList.add('tabs-panel--active');
             tabsBtn.classList.add('btn-active');
         });
     });
@@ -31,14 +31,14 @@ const initCatalogTabs = () => {
             }
 
             document.querySelectorAll('.portrait-panel').forEach((tabsContent) => {
-                tabsContent.classList.remove('portrait-panel-active');
+                tabsContent.classList.remove('portrait-panel--active');
             });
 
             document.querySelectorAll('.catalog__content-text').forEach((el) => {
                 el.classList.remove('catalog__content-text--active');
             });
 
-            target.classList.add('portrait-panel-active');
+            target.classList.add('portrait-panel--active');
             tabsBtn.classList.add('catalog__content-text--active');
 
             if (document.documentElement.clientWidth < 667) {

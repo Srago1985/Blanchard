@@ -1071,7 +1071,7 @@ ul {
     display: none;
 }
 
-.tabs-panel-active {
+.tabs-panel--active {
     display: flex;
 }
 
@@ -1079,7 +1079,7 @@ ul {
     display: none;
 }
 
-.portrait-panel-active {
+.portrait-panel--active {
     display: block;
 }
 
@@ -3530,7 +3530,7 @@ input::-webkit-inner-spin-button {
         margin: 0;        
     }
 
-    .tabs-panel-active {
+    .tabs-panel--active {
         flex-direction: column-reverse;
     }
 
