@@ -618,21 +618,21 @@ ul {
     animation: pulse 10s ease-in-out infinite;         
 }
 
-.slide1 {
+.hero__slide--alkazar {
     overflow: hidden;
     background-image: url(../IMG/alkazar.jpg);
     width: 100%;
     background-repeat: no-repeat;    
 }
 
-.slide2 {
+.hero__slide--lemoine {
     overflow: hidden;
     background-image: url(../IMG/lemoine.jpg);    
     width: 100%;
     background-repeat: no-repeat;    
 }
 
-.slide3 {
+.hero__slide--mason {
     overflow: hidden;
     background-image: url(../IMG/mason.jpg);    
     width: 100%;
@@ -3147,17 +3147,17 @@ input::-webkit-inner-spin-button {
         top: 0;
     }
 
-    .slide1 {
+    .hero__slide--alkazar {
         background-image: url(../IMG/alkazar1024.jpg);
         background-size: cover;
     }
 
-    .slide2 {
+    .hero__slide--lemoine {
         background-image: url(../IMG/lemoine1024.png);
         background-size: cover;
     }
 
-    .slide3 {
+    .hero__slide--mason {
         background-image: url(../IMG/mason1024.png);
         background-size: cover;
     }
@@ -3455,15 +3455,15 @@ input::-webkit-inner-spin-button {
         padding-bottom: 68px;
     }
 
-    .slide1 {
+    .hero__slide--alkazar {
         background-image: url(../IMG/alkazar768.jpg);
     }
 
-    .slide2 {
+    .hero__slide--lemoine {
         background-image: url(../IMG/lemoine768.jpg);
     }
 
-    .slide3 {
+    .hero__slide--mason {
         background-image: url(../IMG/mason768.jpg);
     }
 
@@ -4466,11 +4466,11 @@ input::-webkit-inner-spin-button {
         line-height: 1.333;
     }
 
-    .slide2 {
+    .hero__slide--lemoine {
         background-image: url(../IMG/lemoine320.jpg);
     }
 
-    .slide3 {
+    .hero__slide--mason {
         background-image: url(../IMG/mason320.jpg);
     }
 
