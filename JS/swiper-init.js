@@ -20,12 +20,12 @@ const swiper1 = new Swiper('.swiper1', {
         rows: 1,
     },
     pagination: {
-        el: '.swiper1__pagination',
+        el: '.gallery__slider-pagination',
         type: 'fraction',
     },
     navigation: {
-        nextEl: '.swiper1__buttons-next',
-        prevEl: '.swiper1__buttons-prev',
+        nextEl: '.gallery__slider-button--next',
+        prevEl: '.gallery__slider-button--prev',
     },
     breakpoints: {
         453: {
