@@ -1576,7 +1576,7 @@ ul {
 	height: 100%;
 }
 
-.modal-close {
+.modal__close {
     background-image: url(../IMG/close-cross.svg);
     border: none;
     background-color: transparent;
