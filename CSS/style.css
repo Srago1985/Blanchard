@@ -1479,7 +1479,7 @@ ul {
     column-count: 3;   
 }
 
-.catalog__right-country.accordion.ui-accordion.ui-widget.ui-helper-reset {
+.catalog__right-country.catalog__accordion.ui-accordion.ui-widget.ui-helper-reset {
     width: 100%;
 }
 
