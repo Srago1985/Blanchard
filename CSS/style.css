@@ -1067,19 +1067,19 @@ ul {
     margin-right: 50px;
 }
 
-.tabs-panel {
+.catalog__panel {
     display: none;
 }
 
-.tabs-panel--active {
+.catalog__panel--active {
     display: flex;
 }
 
-.portrait-panel {
+.catalog__portrait {
     display: none;
 }
 
-.portrait-panel--active {
+.catalog__portrait--active {
     display: block;
 }
 
@@ -1292,18 +1292,18 @@ ul {
     outline: none;
 }
 
-.btn-active {
+.catalog__country--active {
     position: relative;
 }
 
-.portrait-panel[data-target="fish4"],
-.portrait-panel[data-target="fish1"],
-.portrait-panel[data-target="fish2"],
-.portrait-panel[data-target="fish5"] {
+.catalog__portrait[data-target="fish4"],
+.catalog__portrait[data-target="fish1"],
+.catalog__portrait[data-target="fish2"],
+.catalog__portrait[data-target="fish5"] {
     display: block;
 }
 
-.btn-active::after {
+.catalog__country--active::after {
     position: absolute;
     content: '';
     top: -8px;
@@ -3530,7 +3530,7 @@ input::-webkit-inner-spin-button {
         margin: 0;        
     }
 
-    .tabs-panel--active {
+    .catalog__panel--active {
         flex-direction: column-reverse;
     }
 
